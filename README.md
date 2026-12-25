@@ -6,7 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+AI+Agents;Generative+AI+%7C+RAG+%7C+LLMs;Backend+Development+%26+Cloud+Computing;Always+Learning+Something+New" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Itzmeranjan71&color=00b4d8&style=for-the-badge)
 
 </div>
 
