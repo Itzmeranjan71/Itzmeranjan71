@@ -1,8 +1,5 @@
 # Hi, I'm Ranjan Kumar 👋
 
-I am a B.Tech Computer Science Engineering (AI & ML) student
-at Brainware University, Kolkata (2023–2027).
-
 I am passionate about Artificial Intelligence, Machine Learning,
 Generative AI, and Software Engineering. I enjoy developing
 intelligent applications, experimenting with emerging technologies,
@@ -12,8 +9,6 @@ My current focus is on building LLM-powered applications,
 retrieval-augmented generation systems, multi-agent architectures,
 and scalable backend services.
 
-I am working towards a career in AI/ML Engineering,
-Data Science, and Software Development.
 
 ## 🔭 What I Work On
 
@@ -121,12 +116,14 @@ Data Science, and Software Development.
 
 ## 📫 Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ranjan-kumar-63a705328)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranjankumar07072004@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Itzmeranjan71)
 
-<!-- Add your LinkedIn profile URL here -->
+- 📧 **Email:** ranjankumar07072004@gmail.com
+- 📍 **Location:** Kolkata, West Bengal, India
 
----
-
-Open to internships, entry-level opportunities, technical
+Open to full-time opportunities, technical
 collaborations, and open-source contributions in AI/ML,
-Data Science, and Software Engineering.
+Generative AI, Data Science, and Software Engineering.
+
