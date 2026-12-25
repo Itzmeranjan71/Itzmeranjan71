@@ -118,13 +118,6 @@ Data Science, and Software Development.
 - Cloud Computing
 - Open Source Development
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Itzmeranjan71&show_icons=true&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Itzmeranjan71&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Itzmeranjan71&layout=compact&hide_border=true)
 
 ## 📫 Connect With Me
 
