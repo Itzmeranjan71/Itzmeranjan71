@@ -56,8 +56,6 @@ and scalable backend services.
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-![HTTPX](https://img.shields.io/badge/HTTPX-202020?style=for-the-badge)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge)
 
 ### Development Tools & Environment
 
